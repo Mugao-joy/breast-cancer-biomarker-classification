@@ -1,0 +1,13 @@
+inclusion_status,exclusion_reason,cohort,tissue_type,pam50_label_raw,n_samples
+included,,discovery_train,tumor,LumA,185
+included,,discovery_train,tumor,LumB,102
+included,,discovery_train,tumor,Basal,78
+included,,discovery_train,tumor,Her2,46
+included,,heldout_test,tumor,LumA,46
+included,,heldout_test,tumor,LumB,25
+excluded,non_primary_tumor,excluded,tumor-adjacent normal,Normal,22
+included,,heldout_test,tumor,Basal,20
+included,,heldout_test,tumor,Her2,12
+excluded,subtype_outside_four_class_question,excluded,tumor,Normal,8
+excluded,non_primary_tumor,excluded,metastatic,LumB,2
+excluded,non_primary_tumor,excluded,metastatic,LumA,1

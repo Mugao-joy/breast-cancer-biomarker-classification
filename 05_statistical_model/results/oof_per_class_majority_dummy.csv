@@ -1,0 +1,5 @@
+subtype,precision,recall,f1,support
+Luminal A,0.45012165450121655,1.0,0.6208053691275168,185
+Luminal B,0.0,0.0,0.0,102
+HER2-enriched,0.0,0.0,0.0,46
+Basal-like,0.0,0.0,0.0,78

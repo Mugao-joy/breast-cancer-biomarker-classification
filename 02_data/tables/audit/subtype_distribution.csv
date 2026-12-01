@@ -1,0 +1,9 @@
+pam50_label_raw,pam50_label_standard,tissue_type,n_samples
+Basal,Basal-like,tumor,98
+Her2,HER2-enriched,tumor,58
+LumA,Luminal A,metastatic,1
+LumA,Luminal A,tumor,231
+LumB,Luminal B,metastatic,2
+LumB,Luminal B,tumor,127
+Normal,Normal-like,tumor,8
+Normal,Normal-like,tumor-adjacent normal,22

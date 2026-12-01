@@ -1,0 +1,548 @@
+sample_id,patient_id,tissue_type,sample_type_code,plate,pam50_label_raw,pam50_label_standard,sigclust_cluster,inclusion_status,exclusion_reason,cohort
+TCGA-A1-A0SD-01A-11R-A115-07,TCGA-A1-A0SD,tumor,01,A115,LumA,Luminal A,-9,included,,discovery_train
+TCGA-A1-A0SE-01A-11R-A084-07,TCGA-A1-A0SE,tumor,01,A084,LumA,Luminal A,-5,included,,heldout_test
+TCGA-A1-A0SH-01A-11R-A084-07,TCGA-A1-A0SH,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A1-A0SJ-01A-11R-A084-07,TCGA-A1-A0SJ,tumor,01,A084,LumA,Luminal A,-3,included,,discovery_train
+TCGA-A1-A0SK-01A-12R-A084-07,TCGA-A1-A0SK,tumor,01,A084,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A1-A0SM-01A-11R-A084-07,TCGA-A1-A0SM,tumor,01,A084,LumB,Luminal B,-1,included,,heldout_test
+TCGA-A1-A0SO-01A-22R-A084-07,TCGA-A1-A0SO,tumor,01,A084,Basal,Basal-like,-13,included,,heldout_test
+TCGA-A2-A04N-01A-11R-A115-07,TCGA-A2-A04N,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A04P-01A-31R-A034-07,TCGA-A2-A04P,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A04Q-01A-21R-A034-07,TCGA-A2-A04Q,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A04R-01A-41R-A109-07,TCGA-A2-A04R,tumor,01,A109,LumB,Luminal B,-10,included,,discovery_train
+TCGA-A2-A04T-01A-21R-A034-07,TCGA-A2-A04T,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A04U-01A-11R-A115-07,TCGA-A2-A04U,tumor,01,A115,Basal,Basal-like,-13,included,,heldout_test
+TCGA-A2-A04V-01A-21R-A034-07,TCGA-A2-A04V,tumor,01,A034,LumA,Luminal A,0,included,,discovery_train
+TCGA-A2-A04W-01A-31R-A115-07,TCGA-A2-A04W,tumor,01,A115,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-A2-A04X-01A-21R-A034-07,TCGA-A2-A04X,tumor,01,A034,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A2-A04Y-01A-21R-A034-07,TCGA-A2-A04Y,tumor,01,A034,LumA,Luminal A,-2,included,,discovery_train
+TCGA-A2-A0CL-01A-11R-A115-07,TCGA-A2-A0CL,tumor,01,A115,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A2-A0CM-01A-31R-A034-07,TCGA-A2-A0CM,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A0CP-01A-11R-A034-07,TCGA-A2-A0CP,tumor,01,A034,LumA,Luminal A,-5,included,,heldout_test
+TCGA-A2-A0CQ-01A-21R-A034-07,TCGA-A2-A0CQ,tumor,01,A034,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A2-A0CS-01A-11R-A115-07,TCGA-A2-A0CS,tumor,01,A115,LumA,Luminal A,-12,included,,heldout_test
+TCGA-A2-A0CT-01A-31R-A056-07,TCGA-A2-A0CT,tumor,01,A056,LumB,Luminal B,-10,included,,heldout_test
+TCGA-A2-A0CU-01A-12R-A034-07,TCGA-A2-A0CU,tumor,01,A034,LumA,Luminal A,0,included,,heldout_test
+TCGA-A2-A0CV-01A-31R-A115-07,TCGA-A2-A0CV,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0CW-01A-21R-A115-07,TCGA-A2-A0CW,tumor,01,A115,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A2-A0CX-01A-21R-A00Z-07,TCGA-A2-A0CX,tumor,01,A00Z,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-A2-A0CY-01A-12R-A034-07,TCGA-A2-A0CY,tumor,01,A034,Her2,HER2-enriched,0,included,,discovery_train
+TCGA-A2-A0CZ-01A-11R-A034-07,TCGA-A2-A0CZ,tumor,01,A034,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0D0-01A-11R-A00Z-07,TCGA-A2-A0D0,tumor,01,A00Z,Basal,Basal-like,-13,included,,heldout_test
+TCGA-A2-A0D1-01A-11R-A034-07,TCGA-A2-A0D1,tumor,01,A034,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A2-A0D2-01A-21R-A034-07,TCGA-A2-A0D2,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A0D3-01A-11R-A115-07,TCGA-A2-A0D3,tumor,01,A115,LumA,Luminal A,-5,included,,heldout_test
+TCGA-A2-A0D4-01A-11R-A00Z-07,TCGA-A2-A0D4,tumor,01,A00Z,LumB,Luminal B,-10,included,,heldout_test
+TCGA-A2-A0EM-01A-11R-A034-07,TCGA-A2-A0EM,tumor,01,A034,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A2-A0EN-01A-13R-A084-07,TCGA-A2-A0EN,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0EO-01A-11R-A034-07,TCGA-A2-A0EO,tumor,01,A034,LumA,Luminal A,-5,included,,heldout_test
+TCGA-A2-A0EQ-01A-11R-A034-07,TCGA-A2-A0EQ,tumor,01,A034,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A2-A0ER-01A-21R-A034-07,TCGA-A2-A0ER,tumor,01,A034,LumB,Luminal B,-10,included,,discovery_train
+TCGA-A2-A0ES-01A-11R-A115-07,TCGA-A2-A0ES,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0ET-01A-31R-A034-07,TCGA-A2-A0ET,tumor,01,A034,LumA,Luminal A,-10,included,,discovery_train
+TCGA-A2-A0EU-01A-22R-A056-07,TCGA-A2-A0EU,tumor,01,A056,LumA,Luminal A,-10,included,,discovery_train
+TCGA-A2-A0EV-01A-11R-A034-07,TCGA-A2-A0EV,tumor,01,A034,LumA,Luminal A,0,included,,discovery_train
+TCGA-A2-A0EW-01A-21R-A115-07,TCGA-A2-A0EW,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0EX-01A-21R-A034-07,TCGA-A2-A0EX,tumor,01,A034,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0EY-01A-11R-A034-07,TCGA-A2-A0EY,tumor,01,A034,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A2-A0ST-01A-12R-A084-07,TCGA-A2-A0ST,tumor,01,A084,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A0SU-01A-11R-A084-07,TCGA-A2-A0SU,tumor,01,A084,LumA,Luminal A,0,included,,discovery_train
+TCGA-A2-A0SV-01A-11R-A084-07,TCGA-A2-A0SV,tumor,01,A084,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A2-A0SW-01A-11R-A084-07,TCGA-A2-A0SW,tumor,01,A084,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A2-A0SX-01A-12R-A084-07,TCGA-A2-A0SX,tumor,01,A084,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A0SY-01A-31R-A084-07,TCGA-A2-A0SY,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0T0-01A-22R-A084-07,TCGA-A2-A0T0,tumor,01,A084,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A0T1-01A-21R-A084-07,TCGA-A2-A0T1,tumor,01,A084,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-A2-A0T2-01A-11R-A084-07,TCGA-A2-A0T2,tumor,01,A084,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A0T3-01A-21R-A115-07,TCGA-A2-A0T3,tumor,01,A115,LumB,Luminal B,0,included,,discovery_train
+TCGA-A2-A0T4-01A-31R-A084-07,TCGA-A2-A0T4,tumor,01,A084,LumB,Luminal B,-5,included,,discovery_train
+TCGA-A2-A0T5-01A-21R-A084-07,TCGA-A2-A0T5,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0T6-01A-11R-A084-07,TCGA-A2-A0T6,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0T7-01A-21R-A084-07,TCGA-A2-A0T7,tumor,01,A084,LumA,Luminal A,-3,included,,discovery_train
+TCGA-A2-A0YC-01A-11R-A109-07,TCGA-A2-A0YC,tumor,01,A109,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A2-A0YD-01A-11R-A109-07,TCGA-A2-A0YD,tumor,01,A109,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A2-A0YE-01A-11R-A109-07,TCGA-A2-A0YE,tumor,01,A109,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A0YF-01A-21R-A109-07,TCGA-A2-A0YF,tumor,01,A109,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A2-A0YG-01A-21R-A109-07,TCGA-A2-A0YG,tumor,01,A109,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A2-A0YH-01A-11R-A109-07,TCGA-A2-A0YH,tumor,01,A109,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A2-A0YI-01A-31R-A10J-07,TCGA-A2-A0YI,tumor,01,A10J,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A2-A0YJ-01A-11R-A109-07,TCGA-A2-A0YJ,tumor,01,A109,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A2-A0YK-01A-22R-A109-07,TCGA-A2-A0YK,tumor,01,A109,Normal,Normal-like,-5,excluded,subtype_outside_four_class_question,excluded
+TCGA-A2-A0YL-01A-21R-A109-07,TCGA-A2-A0YL,tumor,01,A109,LumA,Luminal A,-5,included,,heldout_test
+TCGA-A2-A0YM-01A-11R-A109-07,TCGA-A2-A0YM,tumor,01,A109,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A7-A0CD-01A-11R-A00Z-07,TCGA-A7-A0CD,tumor,01,A00Z,LumA,Luminal A,-10,included,,discovery_train
+TCGA-A7-A0CE-01A-11R-A00Z-07,TCGA-A7-A0CE,tumor,01,A00Z,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A7-A0CG-01A-12R-A056-07,TCGA-A7-A0CG,tumor,01,A056,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A7-A0CH-01A-21R-A00Z-07,TCGA-A7-A0CH,tumor,01,A00Z,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A7-A0CJ-01A-21R-A00Z-07,TCGA-A7-A0CJ,tumor,01,A00Z,LumB,Luminal B,-6,included,,discovery_train
+TCGA-A7-A0D9-01A-31R-A056-07,TCGA-A7-A0D9,tumor,01,A056,LumA,Luminal A,-3,included,,discovery_train
+TCGA-A7-A0DA-01A-31R-A115-07,TCGA-A7-A0DA,tumor,01,A115,Basal,Basal-like,-13,included,,heldout_test
+TCGA-A7-A0DB-01A-11R-A00Z-07,TCGA-A7-A0DB,tumor,01,A00Z,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A7-A13D-01A-13R-A12P-07,TCGA-A7-A13D,tumor,01,A12P,Basal,Basal-like,-13,included,,heldout_test
+TCGA-A7-A13E-01A-11R-A12P-07,TCGA-A7-A13E,tumor,01,A12P,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A7-A13F-01A-11R-A12P-07,TCGA-A7-A13F,tumor,01,A12P,LumB,Luminal B,0,included,,heldout_test
+TCGA-A7-A13F-11A-42R-A12P-07,TCGA-A7-A13F,tumor-adjacent normal,11,A12P,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-A8-A06N-01A-12R-A056-07,TCGA-A8-A06N,tumor,01,A056,LumB,Luminal B,-10,included,,heldout_test
+TCGA-A8-A06O-01A-11R-A00Z-07,TCGA-A8-A06O,tumor,01,A00Z,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A8-A06P-01A-11R-A00Z-07,TCGA-A8-A06P,tumor,01,A00Z,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A8-A06Q-01A-11R-A034-07,TCGA-A8-A06Q,tumor,01,A034,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A8-A06R-01A-11R-A00Z-07,TCGA-A8-A06R,tumor,01,A00Z,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A8-A06T-01A-11R-A00Z-07,TCGA-A8-A06T,tumor,01,A00Z,LumA,Luminal A,-10,included,,discovery_train
+TCGA-A8-A06U-01A-11R-A00Z-07,TCGA-A8-A06U,tumor,01,A00Z,LumA,Luminal A,-2,included,,discovery_train
+TCGA-A8-A06X-01A-21R-A00Z-07,TCGA-A8-A06X,tumor,01,A00Z,LumB,Luminal B,-2,included,,heldout_test
+TCGA-A8-A06Y-01A-21R-A00Z-07,TCGA-A8-A06Y,tumor,01,A00Z,LumA,Luminal A,0,included,,discovery_train
+TCGA-A8-A06Z-01A-11R-A00Z-07,TCGA-A8-A06Z,tumor,01,A00Z,LumB,Luminal B,-10,included,,discovery_train
+TCGA-A8-A075-01A-11R-A084-07,TCGA-A8-A075,tumor,01,A084,Her2,HER2-enriched,-2,included,,heldout_test
+TCGA-A8-A076-01A-21R-A00Z-07,TCGA-A8-A076,tumor,01,A00Z,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A8-A079-01A-21R-A00Z-07,TCGA-A8-A079,tumor,01,A00Z,LumB,Luminal B,-6,included,,heldout_test
+TCGA-A8-A07B-01A-11R-A00Z-07,TCGA-A8-A07B,tumor,01,A00Z,Her2,HER2-enriched,-1,included,,discovery_train
+TCGA-A8-A07C-01A-11R-A034-07,TCGA-A8-A07C,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A8-A07E-01A-11R-A034-07,TCGA-A8-A07E,tumor,01,A034,LumA,Luminal A,-4,included,,discovery_train
+TCGA-A8-A07F-01A-11R-A00Z-07,TCGA-A8-A07F,tumor,01,A00Z,LumA,Luminal A,-1,included,,discovery_train
+TCGA-A8-A07G-01A-11R-A034-07,TCGA-A8-A07G,tumor,01,A034,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A8-A07I-01A-11R-A00Z-07,TCGA-A8-A07I,tumor,01,A00Z,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A8-A07J-01A-11R-A00Z-07,TCGA-A8-A07J,tumor,01,A00Z,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A8-A07L-01A-11R-A040-07,TCGA-A8-A07L,tumor,01,A040,LumB,Luminal B,-10,included,,discovery_train
+TCGA-A8-A07O-01A-11R-A00Z-07,TCGA-A8-A07O,tumor,01,A00Z,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A8-A07P-01A-11R-A00Z-07,TCGA-A8-A07P,tumor,01,A00Z,LumA,Luminal A,-10,included,,discovery_train
+TCGA-A8-A07R-01A-21R-A034-07,TCGA-A8-A07R,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A8-A07S-01A-11R-A034-07,TCGA-A8-A07S,tumor,01,A034,LumB,Luminal B,-12,included,,discovery_train
+TCGA-A8-A07U-01A-11R-A034-07,TCGA-A8-A07U,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A8-A07W-01A-11R-A00Z-07,TCGA-A8-A07W,tumor,01,A00Z,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A8-A07Z-01A-11R-A00Z-07,TCGA-A8-A07Z,tumor,01,A00Z,LumB,Luminal B,-12,included,,heldout_test
+TCGA-A8-A081-01A-11R-A00Z-07,TCGA-A8-A081,tumor,01,A00Z,Her2,HER2-enriched,-2,included,,heldout_test
+TCGA-A8-A082-01A-11R-A00Z-07,TCGA-A8-A082,tumor,01,A00Z,LumB,Luminal B,-9,included,,discovery_train
+TCGA-A8-A083-01A-21R-A00Z-07,TCGA-A8-A083,tumor,01,A00Z,LumA,Luminal A,-12,included,,heldout_test
+TCGA-A8-A084-01A-21R-A00Z-07,TCGA-A8-A084,tumor,01,A00Z,LumB,Luminal B,-1,included,,discovery_train
+TCGA-A8-A085-01A-11R-A00Z-07,TCGA-A8-A085,tumor,01,A00Z,LumB,Luminal B,-10,included,,discovery_train
+TCGA-A8-A086-01A-11R-A00Z-07,TCGA-A8-A086,tumor,01,A00Z,LumA,Luminal A,-9,included,,discovery_train
+TCGA-A8-A08A-01A-11R-A00Z-07,TCGA-A8-A08A,tumor,01,A00Z,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A8-A08B-01A-11R-A00Z-07,TCGA-A8-A08B,tumor,01,A00Z,Her2,HER2-enriched,-1,included,,discovery_train
+TCGA-A8-A08C-01A-11R-A00Z-07,TCGA-A8-A08C,tumor,01,A00Z,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A8-A08F-01A-11R-A00Z-07,TCGA-A8-A08F,tumor,01,A00Z,LumB,Luminal B,-2,included,,heldout_test
+TCGA-A8-A08G-01A-11R-A00Z-07,TCGA-A8-A08G,tumor,01,A00Z,LumB,Luminal B,-10,included,,discovery_train
+TCGA-A8-A08H-01A-21R-A00Z-07,TCGA-A8-A08H,tumor,01,A00Z,Basal,Basal-like,-5,included,,discovery_train
+TCGA-A8-A08I-01A-11R-A00Z-07,TCGA-A8-A08I,tumor,01,A00Z,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A8-A08J-01A-11R-A00Z-07,TCGA-A8-A08J,tumor,01,A00Z,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A8-A08L-01A-11R-A00Z-07,TCGA-A8-A08L,tumor,01,A00Z,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A8-A08O-01A-21R-A056-07,TCGA-A8-A08O,tumor,01,A056,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A8-A08P-01A-11R-A00Z-07,TCGA-A8-A08P,tumor,01,A00Z,LumB,Luminal B,-2,included,,heldout_test
+TCGA-A8-A08R-01A-11R-A034-07,TCGA-A8-A08R,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-A8-A08T-01A-21R-A00Z-07,TCGA-A8-A08T,tumor,01,A00Z,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A8-A08X-01A-21R-A00Z-07,TCGA-A8-A08X,tumor,01,A00Z,Her2,HER2-enriched,-13,included,,heldout_test
+TCGA-A8-A08Z-01A-21R-A00Z-07,TCGA-A8-A08Z,tumor,01,A00Z,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A8-A090-01A-11R-A00Z-07,TCGA-A8-A090,tumor,01,A00Z,LumA,Luminal A,0,included,,discovery_train
+TCGA-A8-A091-01A-11R-A00Z-07,TCGA-A8-A091,tumor,01,A00Z,LumA,Luminal A,-10,included,,discovery_train
+TCGA-A8-A092-01A-11R-A00Z-07,TCGA-A8-A092,tumor,01,A00Z,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A8-A093-01A-11R-A00Z-07,TCGA-A8-A093,tumor,01,A00Z,LumA,Luminal A,-12,included,,heldout_test
+TCGA-A8-A094-01A-11R-A00Z-07,TCGA-A8-A094,tumor,01,A00Z,Her2,HER2-enriched,-11,included,,heldout_test
+TCGA-A8-A095-01A-11R-A00Z-07,TCGA-A8-A095,tumor,01,A00Z,LumB,Luminal B,-7,included,,discovery_train
+TCGA-A8-A096-01A-11R-A00Z-07,TCGA-A8-A096,tumor,01,A00Z,LumB,Luminal B,-12,included,,discovery_train
+TCGA-A8-A097-01A-11R-A034-07,TCGA-A8-A097,tumor,01,A034,LumB,Luminal B,0,included,,heldout_test
+TCGA-A8-A099-01A-11R-A00Z-07,TCGA-A8-A099,tumor,01,A00Z,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A8-A09A-01A-11R-A00Z-07,TCGA-A8-A09A,tumor,01,A00Z,LumA,Luminal A,-3,included,,discovery_train
+TCGA-A8-A09B-01A-11R-A00Z-07,TCGA-A8-A09B,tumor,01,A00Z,LumA,Luminal A,0,included,,discovery_train
+TCGA-A8-A09C-01A-11R-A00Z-07,TCGA-A8-A09C,tumor,01,A00Z,LumB,Luminal B,0,included,,discovery_train
+TCGA-A8-A09D-01A-11R-A00Z-07,TCGA-A8-A09D,tumor,01,A00Z,LumB,Luminal B,-3,included,,discovery_train
+TCGA-A8-A09G-01A-21R-A00Z-07,TCGA-A8-A09G,tumor,01,A00Z,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-A8-A09I-01A-22R-A034-07,TCGA-A8-A09I,tumor,01,A034,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A8-A09M-01A-11R-A00Z-07,TCGA-A8-A09M,tumor,01,A00Z,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A8-A09N-01A-11R-A00Z-07,TCGA-A8-A09N,tumor,01,A00Z,LumB,Luminal B,0,included,,heldout_test
+TCGA-A8-A09Q-01A-11R-A00Z-07,TCGA-A8-A09Q,tumor,01,A00Z,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A8-A09R-01A-11R-A00Z-07,TCGA-A8-A09R,tumor,01,A00Z,LumB,Luminal B,0,included,,heldout_test
+TCGA-A8-A09T-01A-11R-A00Z-07,TCGA-A8-A09T,tumor,01,A00Z,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A8-A09V-01A-11R-A034-07,TCGA-A8-A09V,tumor,01,A034,LumA,Luminal A,-12,included,,discovery_train
+TCGA-A8-A09W-01A-11R-A00Z-07,TCGA-A8-A09W,tumor,01,A00Z,LumB,Luminal B,-2,included,,discovery_train
+TCGA-A8-A09X-01A-11R-A00Z-07,TCGA-A8-A09X,tumor,01,A00Z,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-A8-A09Z-01A-11R-A00Z-07,TCGA-A8-A09Z,tumor,01,A00Z,LumB,Luminal B,0,included,,discovery_train
+TCGA-A8-A0A1-01A-11R-A00Z-07,TCGA-A8-A0A1,tumor,01,A00Z,LumA,Luminal A,-5,included,,heldout_test
+TCGA-A8-A0A2-01A-11R-A034-07,TCGA-A8-A0A2,tumor,01,A034,LumA,Luminal A,0,included,,discovery_train
+TCGA-A8-A0A4-01A-11R-A00Z-07,TCGA-A8-A0A4,tumor,01,A00Z,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A8-A0A6-01A-12R-A056-07,TCGA-A8-A0A6,tumor,01,A056,LumA,Luminal A,-5,included,,discovery_train
+TCGA-A8-A0A7-01A-11R-A040-07,TCGA-A8-A0A7,tumor,01,A040,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-A8-A0A9-01A-11R-A00Z-07,TCGA-A8-A0A9,tumor,01,A00Z,LumB,Luminal B,0,included,,discovery_train
+TCGA-A8-A0AB-01A-11R-A034-07,TCGA-A8-A0AB,tumor,01,A034,LumB,Luminal B,-1,included,,discovery_train
+TCGA-A8-A0AD-01A-11R-A056-07,TCGA-A8-A0AD,tumor,01,A056,LumA,Luminal A,-12,included,,discovery_train
+TCGA-AN-A03X-01A-21R-A00Z-07,TCGA-AN-A03X,tumor,01,A00Z,LumA,Luminal A,0,included,,heldout_test
+TCGA-AN-A03Y-01A-21R-A00Z-07,TCGA-AN-A03Y,tumor,01,A00Z,LumB,Luminal B,-1,included,,discovery_train
+TCGA-AN-A041-01A-11R-A034-07,TCGA-AN-A041,tumor,01,A034,LumB,Luminal B,-2,included,,heldout_test
+TCGA-AN-A046-01A-21R-A034-07,TCGA-AN-A046,tumor,01,A034,LumA,Luminal A,0,included,,discovery_train
+TCGA-AN-A049-01A-21R-A00Z-07,TCGA-AN-A049,tumor,01,A00Z,LumB,Luminal B,0,included,,heldout_test
+TCGA-AN-A04A-01A-21R-A034-07,TCGA-AN-A04A,tumor,01,A034,LumA,Luminal A,-5,included,,heldout_test
+TCGA-AN-A04C-01A-21R-A034-07,TCGA-AN-A04C,tumor,01,A034,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-AN-A04D-01A-21R-A034-07,TCGA-AN-A04D,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AN-A0AJ-01A-11R-A00Z-07,TCGA-AN-A0AJ,tumor,01,A00Z,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AN-A0AK-01A-21R-A00Z-07,TCGA-AN-A0AK,tumor,01,A00Z,LumB,Luminal B,-10,included,,discovery_train
+TCGA-AN-A0AL-01A-11R-A00Z-07,TCGA-AN-A0AL,tumor,01,A00Z,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AN-A0AM-01A-11R-A034-07,TCGA-AN-A0AM,tumor,01,A034,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AN-A0AR-01A-11R-A00Z-07,TCGA-AN-A0AR,tumor,01,A00Z,Basal,Basal-like,-13,included,,heldout_test
+TCGA-AN-A0AS-01A-11R-A00Z-07,TCGA-AN-A0AS,tumor,01,A00Z,LumB,Luminal B,-1,included,,discovery_train
+TCGA-AN-A0AT-01A-11R-A034-07,TCGA-AN-A0AT,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AN-A0FD-01A-11R-A034-07,TCGA-AN-A0FD,tumor,01,A034,LumA,Luminal A,-8,included,,discovery_train
+TCGA-AN-A0FF-01A-11R-A034-07,TCGA-AN-A0FF,tumor,01,A034,LumB,Luminal B,0,included,,discovery_train
+TCGA-AN-A0FJ-01A-11R-A00Z-07,TCGA-AN-A0FJ,tumor,01,A00Z,Basal,Basal-like,-13,included,,heldout_test
+TCGA-AN-A0FK-01A-11R-A034-07,TCGA-AN-A0FK,tumor,01,A034,LumB,Luminal B,-12,included,,discovery_train
+TCGA-AN-A0FL-01A-11R-A034-07,TCGA-AN-A0FL,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AN-A0FN-01A-11R-A034-07,TCGA-AN-A0FN,tumor,01,A034,LumA,Luminal A,-5,included,,heldout_test
+TCGA-AN-A0FS-01A-11R-A034-07,TCGA-AN-A0FS,tumor,01,A034,LumA,Luminal A,-5,included,,heldout_test
+TCGA-AN-A0FT-01A-11R-A034-07,TCGA-AN-A0FT,tumor,01,A034,LumA,Luminal A,-2,included,,heldout_test
+TCGA-AN-A0FV-01A-11R-A00Z-07,TCGA-AN-A0FV,tumor,01,A00Z,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-AN-A0FW-01A-11R-A034-07,TCGA-AN-A0FW,tumor,01,A034,LumA,Luminal A,-4,included,,discovery_train
+TCGA-AN-A0FX-01A-11R-A034-07,TCGA-AN-A0FX,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AN-A0FY-01A-11R-A034-07,TCGA-AN-A0FY,tumor,01,A034,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AN-A0FZ-01A-11R-A034-07,TCGA-AN-A0FZ,tumor,01,A034,LumA,Luminal A,-3,included,,discovery_train
+TCGA-AN-A0G0-01A-11R-A034-07,TCGA-AN-A0G0,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AN-A0XL-01A-11R-A10J-07,TCGA-AN-A0XL,tumor,01,A10J,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AN-A0XN-01A-21R-A109-07,TCGA-AN-A0XN,tumor,01,A109,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AN-A0XO-01A-11R-A109-07,TCGA-AN-A0XO,tumor,01,A109,LumA,Luminal A,-7,included,,heldout_test
+TCGA-AN-A0XP-01A-11R-A109-07,TCGA-AN-A0XP,tumor,01,A109,LumA,Luminal A,-12,included,,discovery_train
+TCGA-AN-A0XR-01A-11R-A109-07,TCGA-AN-A0XR,tumor,01,A109,LumB,Luminal B,-12,included,,discovery_train
+TCGA-AN-A0XS-01A-22R-A109-07,TCGA-AN-A0XS,tumor,01,A109,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AN-A0XT-01A-11R-A109-07,TCGA-AN-A0XT,tumor,01,A109,LumA,Luminal A,0,included,,discovery_train
+TCGA-AN-A0XU-01A-11R-A109-07,TCGA-AN-A0XU,tumor,01,A109,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AN-A0XV-01A-11R-A109-07,TCGA-AN-A0XV,tumor,01,A109,LumA,Luminal A,0,included,,discovery_train
+TCGA-AN-A0XW-01A-11R-A109-07,TCGA-AN-A0XW,tumor,01,A109,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AO-A03L-01A-41R-A056-07,TCGA-AO-A03L,tumor,01,A056,Her2,HER2-enriched,-2,included,,heldout_test
+TCGA-AO-A03M-01B-11R-A10J-07,TCGA-AO-A03M,tumor,01,A10J,LumA,Luminal A,-2,included,,discovery_train
+TCGA-AO-A03N-01B-11R-A10J-07,TCGA-AO-A03N,tumor,01,A10J,Her2,HER2-enriched,-2,included,,heldout_test
+TCGA-AO-A03O-01A-11R-A00Z-07,TCGA-AO-A03O,tumor,01,A00Z,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AO-A03P-01A-11R-A00Z-07,TCGA-AO-A03P,tumor,01,A00Z,LumB,Luminal B,-10,included,,discovery_train
+TCGA-AO-A03R-01A-21R-A034-07,TCGA-AO-A03R,tumor,01,A034,Normal,Normal-like,0,excluded,subtype_outside_four_class_question,excluded
+TCGA-AO-A03T-01A-21R-A034-07,TCGA-AO-A03T,tumor,01,A034,Normal,Normal-like,-2,excluded,subtype_outside_four_class_question,excluded
+TCGA-AO-A03U-01B-21R-A10J-07,TCGA-AO-A03U,tumor,01,A10J,Normal,Normal-like,-5,excluded,subtype_outside_four_class_question,excluded
+TCGA-AO-A03V-01A-11R-A115-07,TCGA-AO-A03V,tumor,01,A115,LumA,Luminal A,0,included,,discovery_train
+TCGA-AO-A0J2-01A-11R-A034-07,TCGA-AO-A0J2,tumor,01,A034,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-AO-A0J3-01A-11R-A034-07,TCGA-AO-A0J3,tumor,01,A034,LumB,Luminal B,-10,included,,discovery_train
+TCGA-AO-A0J4-01A-11R-A034-07,TCGA-AO-A0J4,tumor,01,A034,Basal,Basal-like,-13,included,,heldout_test
+TCGA-AO-A0J6-01A-11R-A034-07,TCGA-AO-A0J6,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AO-A0J7-01A-11R-A034-07,TCGA-AO-A0J7,tumor,01,A034,LumB,Luminal B,0,included,,discovery_train
+TCGA-AO-A0J8-01A-21R-A034-07,TCGA-AO-A0J8,tumor,01,A034,LumA,Luminal A,-12,included,,heldout_test
+TCGA-AO-A0J9-01A-11R-A034-07,TCGA-AO-A0J9,tumor,01,A034,LumA,Luminal A,-2,included,,discovery_train
+TCGA-AO-A0JA-01A-11R-A056-07,TCGA-AO-A0JA,tumor,01,A056,LumA,Luminal A,-4,included,,discovery_train
+TCGA-AO-A0JB-01A-11R-A056-07,TCGA-AO-A0JB,tumor,01,A056,Normal,Normal-like,-2,excluded,subtype_outside_four_class_question,excluded
+TCGA-AO-A0JC-01A-11R-A056-07,TCGA-AO-A0JC,tumor,01,A056,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AO-A0JD-01A-11R-A056-07,TCGA-AO-A0JD,tumor,01,A056,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AO-A0JE-01A-11R-A056-07,TCGA-AO-A0JE,tumor,01,A056,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-AO-A0JF-01A-11R-A056-07,TCGA-AO-A0JF,tumor,01,A056,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AO-A0JG-01A-31R-A084-07,TCGA-AO-A0JG,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AO-A0JI-01A-21R-A056-07,TCGA-AO-A0JI,tumor,01,A056,LumB,Luminal B,-10,included,,heldout_test
+TCGA-AO-A0JJ-01A-11R-A056-07,TCGA-AO-A0JJ,tumor,01,A056,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AO-A0JL-01A-11R-A056-07,TCGA-AO-A0JL,tumor,01,A056,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AO-A0JM-01A-21R-A056-07,TCGA-AO-A0JM,tumor,01,A056,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AO-A124-01A-11R-A10J-07,TCGA-AO-A124,tumor,01,A10J,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AO-A125-01A-11R-A10J-07,TCGA-AO-A125,tumor,01,A10J,LumA,Luminal A,-12,included,,discovery_train
+TCGA-AO-A126-01A-11R-A10J-07,TCGA-AO-A126,tumor,01,A10J,LumA,Luminal A,0,included,,discovery_train
+TCGA-AO-A128-01A-11R-A10J-07,TCGA-AO-A128,tumor,01,A10J,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AO-A129-01A-21R-A10J-07,TCGA-AO-A129,tumor,01,A10J,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AO-A12A-01A-21R-A115-07,TCGA-AO-A12A,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AO-A12B-01A-11R-A10J-07,TCGA-AO-A12B,tumor,01,A10J,LumB,Luminal B,-12,included,,discovery_train
+TCGA-AO-A12C-01A-11R-A10J-07,TCGA-AO-A12C,tumor,01,A10J,LumA,Luminal A,-5,included,,heldout_test
+TCGA-AO-A12D-01A-11R-A115-07,TCGA-AO-A12D,tumor,01,A115,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-AO-A12E-01A-11R-A10J-07,TCGA-AO-A12E,tumor,01,A10J,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AO-A12F-01A-11R-A115-07,TCGA-AO-A12F,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AO-A12G-01A-11R-A10J-07,TCGA-AO-A12G,tumor,01,A10J,LumA,Luminal A,-1,included,,heldout_test
+TCGA-AO-A12H-01A-11R-A115-07,TCGA-AO-A12H,tumor,01,A115,LumA,Luminal A,-12,included,,discovery_train
+TCGA-AQ-A04H-01B-11R-A10J-07,TCGA-AQ-A04H,tumor,01,A10J,LumB,Luminal B,-10,included,,discovery_train
+TCGA-AQ-A04J-01A-02R-A034-07,TCGA-AQ-A04J,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AQ-A04L-01B-21R-A10J-07,TCGA-AQ-A04L,tumor,01,A10J,LumA,Luminal A,-1,included,,discovery_train
+TCGA-AR-A0TP-01A-11R-A084-07,TCGA-AR-A0TP,tumor,01,A084,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AR-A0TQ-01A-11R-A084-07,TCGA-AR-A0TQ,tumor,01,A084,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AR-A0TR-01A-11R-A084-07,TCGA-AR-A0TR,tumor,01,A084,LumA,Luminal A,-12,included,,discovery_train
+TCGA-AR-A0TS-01A-11R-A115-07,TCGA-AR-A0TS,tumor,01,A115,Basal,Basal-like,-13,included,,heldout_test
+TCGA-AR-A0TT-01A-31R-A084-07,TCGA-AR-A0TT,tumor,01,A084,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AR-A0TU-01A-31R-A109-07,TCGA-AR-A0TU,tumor,01,A109,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AR-A0TV-01A-21R-A084-07,TCGA-AR-A0TV,tumor,01,A084,LumB,Luminal B,-10,included,,discovery_train
+TCGA-AR-A0TW-01A-11R-A084-07,TCGA-AR-A0TW,tumor,01,A084,LumA,Luminal A,-2,included,,discovery_train
+TCGA-AR-A0TX-01A-11R-A084-07,TCGA-AR-A0TX,tumor,01,A084,Her2,HER2-enriched,-11,included,,heldout_test
+TCGA-AR-A0TY-01A-12R-A115-07,TCGA-AR-A0TY,tumor,01,A115,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AR-A0TZ-01A-12R-A084-07,TCGA-AR-A0TZ,tumor,01,A084,LumB,Luminal B,-10,included,,discovery_train
+TCGA-AR-A0U0-01A-11R-A109-07,TCGA-AR-A0U0,tumor,01,A109,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AR-A0U1-01A-11R-A115-07,TCGA-AR-A0U1,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AR-A0U2-01A-11R-A109-07,TCGA-AR-A0U2,tumor,01,A109,LumB,Luminal B,-10,included,,discovery_train
+TCGA-AR-A0U3-01A-11R-A109-07,TCGA-AR-A0U3,tumor,01,A109,LumB,Luminal B,0,included,,discovery_train
+TCGA-AR-A0U4-01A-11R-A109-07,TCGA-AR-A0U4,tumor,01,A109,Basal,Basal-like,-13,included,,heldout_test
+TCGA-AR-A1AH-01A-11R-A12D-07,TCGA-AR-A1AH,tumor,01,A12D,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AR-A1AI-01A-11R-A12P-07,TCGA-AR-A1AI,tumor,01,A12P,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AR-A1AJ-01A-21R-A12P-07,TCGA-AR-A1AJ,tumor,01,A12P,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AR-A1AK-01A-21R-A12P-07,TCGA-AR-A1AK,tumor,01,A12P,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AR-A1AL-01A-21R-A12P-07,TCGA-AR-A1AL,tumor,01,A12P,LumA,Luminal A,-4,included,,discovery_train
+TCGA-AR-A1AN-01A-11R-A12P-07,TCGA-AR-A1AN,tumor,01,A12P,LumA,Luminal A,-5,included,,discovery_train
+TCGA-AR-A1AO-01A-11R-A12P-07,TCGA-AR-A1AO,tumor,01,A12P,Normal,Normal-like,-5,excluded,subtype_outside_four_class_question,excluded
+TCGA-AR-A1AP-01A-11R-A12P-07,TCGA-AR-A1AP,tumor,01,A12P,LumA,Luminal A,0,included,,heldout_test
+TCGA-AR-A1AQ-01A-11R-A12P-07,TCGA-AR-A1AQ,tumor,01,A12P,Basal,Basal-like,-13,included,,heldout_test
+TCGA-AR-A1AR-01A-31R-A137-07,TCGA-AR-A1AR,tumor,01,A137,Basal,Basal-like,-13,included,,discovery_train
+TCGA-AR-A1AS-01A-11R-A12P-07,TCGA-AR-A1AS,tumor,01,A12P,LumA,Luminal A,-7,included,,discovery_train
+TCGA-AR-A1AT-01A-11R-A12P-07,TCGA-AR-A1AT,tumor,01,A12P,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-AR-A1AU-01A-11R-A12P-07,TCGA-AR-A1AU,tumor,01,A12P,LumA,Luminal A,-3,included,,heldout_test
+TCGA-AR-A1AV-01A-21R-A12P-07,TCGA-AR-A1AV,tumor,01,A12P,LumB,Luminal B,-2,included,,discovery_train
+TCGA-AR-A1AW-01A-21R-A12P-07,TCGA-AR-A1AW,tumor,01,A12P,LumA,Luminal A,-12,included,,discovery_train
+TCGA-AR-A1AX-01A-11R-A12P-07,TCGA-AR-A1AX,tumor,01,A12P,LumA,Luminal A,0,included,,discovery_train
+TCGA-AR-A1AY-01A-21R-A12P-07,TCGA-AR-A1AY,tumor,01,A12P,Basal,Basal-like,-13,included,,discovery_train
+TCGA-B6-A0I2-01A-11R-A034-07,TCGA-B6-A0I2,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-B6-A0I5-01A-11R-A034-07,TCGA-B6-A0I5,tumor,01,A034,LumA,Luminal A,-5,included,,discovery_train
+TCGA-B6-A0I6-01A-11R-A034-07,TCGA-B6-A0I6,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-B6-A0I8-01A-11R-A034-07,TCGA-B6-A0I8,tumor,01,A034,LumA,Luminal A,0,included,,heldout_test
+TCGA-B6-A0I9-01A-11R-A034-07,TCGA-B6-A0I9,tumor,01,A034,Her2,HER2-enriched,-2,included,,heldout_test
+TCGA-B6-A0IA-01A-11R-A034-07,TCGA-B6-A0IA,tumor,01,A034,LumA,Luminal A,-12,included,,discovery_train
+TCGA-B6-A0IB-01A-11R-A034-07,TCGA-B6-A0IB,tumor,01,A034,LumB,Luminal B,0,included,,discovery_train
+TCGA-B6-A0IC-01A-11R-A034-07,TCGA-B6-A0IC,tumor,01,A034,LumB,Luminal B,-12,included,,discovery_train
+TCGA-B6-A0IE-01A-11R-A034-07,TCGA-B6-A0IE,tumor,01,A034,Normal,Normal-like,-2,excluded,subtype_outside_four_class_question,excluded
+TCGA-B6-A0IG-01A-11R-A034-07,TCGA-B6-A0IG,tumor,01,A034,LumA,Luminal A,-2,included,,discovery_train
+TCGA-B6-A0IH-01A-11R-A115-07,TCGA-B6-A0IH,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-B6-A0IJ-01A-11R-A034-07,TCGA-B6-A0IJ,tumor,01,A034,Basal,Basal-like,-13,included,,heldout_test
+TCGA-B6-A0IK-01A-12R-A056-07,TCGA-B6-A0IK,tumor,01,A056,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-B6-A0IM-01A-11R-A034-07,TCGA-B6-A0IM,tumor,01,A034,LumB,Luminal B,-10,included,,discovery_train
+TCGA-B6-A0IN-01A-11R-A034-07,TCGA-B6-A0IN,tumor,01,A034,LumA,Luminal A,-2,included,,heldout_test
+TCGA-B6-A0IO-01A-11R-A034-07,TCGA-B6-A0IO,tumor,01,A034,LumA,Luminal A,0,included,,discovery_train
+TCGA-B6-A0IP-01A-11R-A034-07,TCGA-B6-A0IP,tumor,01,A034,LumA,Luminal A,-5,included,,discovery_train
+TCGA-B6-A0IQ-01A-11R-A034-07,TCGA-B6-A0IQ,tumor,01,A034,Basal,Basal-like,-13,included,,discovery_train
+TCGA-B6-A0RE-01A-11R-A056-07,TCGA-B6-A0RE,tumor,01,A056,Basal,Basal-like,-13,included,,discovery_train
+TCGA-B6-A0RG-01A-11R-A056-07,TCGA-B6-A0RG,tumor,01,A056,LumA,Luminal A,0,included,,heldout_test
+TCGA-B6-A0RH-01A-21R-A115-07,TCGA-B6-A0RH,tumor,01,A115,Her2,HER2-enriched,-1,included,,discovery_train
+TCGA-B6-A0RI-01A-11R-A056-07,TCGA-B6-A0RI,tumor,01,A056,LumA,Luminal A,-7,included,,discovery_train
+TCGA-B6-A0RL-01A-11R-A084-07,TCGA-B6-A0RL,tumor,01,A084,LumB,Luminal B,-10,included,,discovery_train
+TCGA-B6-A0RM-01A-11R-A084-07,TCGA-B6-A0RM,tumor,01,A084,LumA,Luminal A,-10,included,,discovery_train
+TCGA-B6-A0RN-01A-12R-A084-07,TCGA-B6-A0RN,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-B6-A0RO-01A-22R-A084-07,TCGA-B6-A0RO,tumor,01,A084,LumA,Luminal A,0,included,,discovery_train
+TCGA-B6-A0RP-01A-21R-A084-07,TCGA-B6-A0RP,tumor,01,A084,LumA,Luminal A,-12,included,,discovery_train
+TCGA-B6-A0RQ-01A-11R-A115-07,TCGA-B6-A0RQ,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-B6-A0RS-01A-11R-A084-07,TCGA-B6-A0RS,tumor,01,A084,Her2,HER2-enriched,0,included,,discovery_train
+TCGA-B6-A0RT-01A-21R-A084-07,TCGA-B6-A0RT,tumor,01,A084,Basal,Basal-like,-13,included,,discovery_train
+TCGA-B6-A0RU-01A-11R-A084-07,TCGA-B6-A0RU,tumor,01,A084,Basal,Basal-like,-13,included,,discovery_train
+TCGA-B6-A0RV-01A-11R-A084-07,TCGA-B6-A0RV,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-B6-A0WS-01A-11R-A115-07,TCGA-B6-A0WS,tumor,01,A115,LumA,Luminal A,0,included,,discovery_train
+TCGA-B6-A0WT-01A-11R-A109-07,TCGA-B6-A0WT,tumor,01,A109,LumA,Luminal A,-2,included,,discovery_train
+TCGA-B6-A0WV-01A-11R-A109-07,TCGA-B6-A0WV,tumor,01,A109,LumB,Luminal B,0,included,,discovery_train
+TCGA-B6-A0WW-01A-11R-A109-07,TCGA-B6-A0WW,tumor,01,A109,LumB,Luminal B,0,included,,discovery_train
+TCGA-B6-A0WX-01A-11R-A109-07,TCGA-B6-A0WX,tumor,01,A109,Basal,Basal-like,-13,included,,discovery_train
+TCGA-B6-A0WY-01A-11R-A109-07,TCGA-B6-A0WY,tumor,01,A109,LumA,Luminal A,-5,included,,heldout_test
+TCGA-B6-A0WZ-01A-11R-A109-07,TCGA-B6-A0WZ,tumor,01,A109,LumA,Luminal A,-12,included,,discovery_train
+TCGA-B6-A0X0-01A-21R-A115-07,TCGA-B6-A0X0,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-B6-A0X1-01A-11R-A109-07,TCGA-B6-A0X1,tumor,01,A109,Basal,Basal-like,-13,included,,discovery_train
+TCGA-B6-A0X4-01A-11R-A109-07,TCGA-B6-A0X4,tumor,01,A109,LumA,Luminal A,-12,included,,discovery_train
+TCGA-B6-A0X5-01A-21R-A109-07,TCGA-B6-A0X5,tumor,01,A109,LumB,Luminal B,0,included,,discovery_train
+TCGA-B6-A0X7-01A-11R-A10J-07,TCGA-B6-A0X7,tumor,01,A10J,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0AU-01A-11R-A12P-07,TCGA-BH-A0AU,tumor,01,A12P,LumB,Luminal B,-3,included,,heldout_test
+TCGA-BH-A0AV-01A-31R-A115-07,TCGA-BH-A0AV,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A0AW-01A-11R-A056-07,TCGA-BH-A0AW,tumor,01,A056,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-BH-A0AY-01A-21R-A00Z-07,TCGA-BH-A0AY,tumor,01,A00Z,LumB,Luminal B,-1,included,,discovery_train
+TCGA-BH-A0AY-11A-23R-A089-07,TCGA-BH-A0AY,tumor-adjacent normal,11,A089,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0AZ-01A-21R-A12P-07,TCGA-BH-A0AZ,tumor,01,A12P,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0B0-01A-21R-A115-07,TCGA-BH-A0B0,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0B1-01A-12R-A056-07,TCGA-BH-A0B1,tumor,01,A056,LumA,Luminal A,-3,included,,discovery_train
+TCGA-BH-A0B3-01A-11R-A056-07,TCGA-BH-A0B3,tumor,01,A056,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A0B3-11B-21R-A089-07,TCGA-BH-A0B3,tumor-adjacent normal,11,A089,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0B4-01A-11R-A00Z-07,TCGA-BH-A0B4,tumor,01,A00Z,LumA,Luminal A,-3,included,,discovery_train
+TCGA-BH-A0B5-01A-11R-A12P-07,TCGA-BH-A0B5,tumor,01,A12P,LumB,Luminal B,-7,included,,discovery_train
+TCGA-BH-A0B7-01A-12R-A115-07,TCGA-BH-A0B7,tumor,01,A115,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-BH-A0B8-01A-21R-A056-07,TCGA-BH-A0B8,tumor,01,A056,LumA,Luminal A,-10,included,,heldout_test
+TCGA-BH-A0B9-01A-11R-A056-07,TCGA-BH-A0B9,tumor,01,A056,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A0BA-01A-11R-A056-07,TCGA-BH-A0BA,tumor,01,A056,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0BC-01A-22R-A084-07,TCGA-BH-A0BC,tumor,01,A084,LumA,Luminal A,-4,included,,discovery_train
+TCGA-BH-A0BD-01A-11R-A034-07,TCGA-BH-A0BD,tumor,01,A034,LumB,Luminal B,0,included,,discovery_train
+TCGA-BH-A0BF-01A-21R-A12P-07,TCGA-BH-A0BF,tumor,01,A12P,LumB,Luminal B,-2,included,,discovery_train
+TCGA-BH-A0BG-01A-11R-A115-07,TCGA-BH-A0BG,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A0BJ-01A-11R-A056-07,TCGA-BH-A0BJ,tumor,01,A056,LumA,Luminal A,-5,included,,heldout_test
+TCGA-BH-A0BJ-11A-23R-A089-07,TCGA-BH-A0BJ,tumor-adjacent normal,11,A089,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0BL-01A-11R-A115-07,TCGA-BH-A0BL,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A0BM-01A-11R-A056-07,TCGA-BH-A0BM,tumor,01,A056,LumA,Luminal A,-5,included,,heldout_test
+TCGA-BH-A0BO-01A-23R-A12D-07,TCGA-BH-A0BO,tumor,01,A12D,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0BP-01A-11R-A115-07,TCGA-BH-A0BP,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0BQ-01A-21R-A115-07,TCGA-BH-A0BQ,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0BR-01A-21R-A115-07,TCGA-BH-A0BR,tumor,01,A115,LumA,Luminal A,-4,included,,heldout_test
+TCGA-BH-A0BS-01A-11R-A12P-07,TCGA-BH-A0BS,tumor,01,A12P,LumA,Luminal A,0,included,,heldout_test
+TCGA-BH-A0BS-11A-11R-A12P-07,TCGA-BH-A0BS,tumor-adjacent normal,11,A12P,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0BT-01A-11R-A12P-07,TCGA-BH-A0BT,tumor,01,A12P,LumA,Luminal A,-12,included,,heldout_test
+TCGA-BH-A0BV-01A-11R-A00Z-07,TCGA-BH-A0BV,tumor,01,A00Z,LumA,Luminal A,0,included,,discovery_train
+TCGA-BH-A0BW-01A-11R-A115-07,TCGA-BH-A0BW,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A0BZ-01A-31R-A12P-07,TCGA-BH-A0BZ,tumor,01,A12P,LumB,Luminal B,-2,included,,discovery_train
+TCGA-BH-A0BZ-11A-61R-A12P-07,TCGA-BH-A0BZ,tumor-adjacent normal,11,A12P,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0C0-01A-21R-A056-07,TCGA-BH-A0C0,tumor,01,A056,LumB,Luminal B,-2,included,,discovery_train
+TCGA-BH-A0C0-11A-21R-A089-07,TCGA-BH-A0C0,tumor-adjacent normal,11,A089,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0C1-01B-11R-A12D-07,TCGA-BH-A0C1,tumor,01,A12D,LumA,Luminal A,-1,included,,discovery_train
+TCGA-BH-A0C3-01A-21R-A12P-07,TCGA-BH-A0C3,tumor,01,A12P,LumB,Luminal B,-4,included,,discovery_train
+TCGA-BH-A0C3-11A-23R-A12P-07,TCGA-BH-A0C3,tumor-adjacent normal,11,A12P,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0C7-01B-11R-A115-07,TCGA-BH-A0C7,tumor,01,A115,LumB,Luminal B,0,included,,discovery_train
+TCGA-BH-A0DD-01A-31R-A12P-07,TCGA-BH-A0DD,tumor,01,A12P,LumB,Luminal B,-6,included,,discovery_train
+TCGA-BH-A0DE-01A-11R-A115-07,TCGA-BH-A0DE,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0DG-01A-21R-A12P-07,TCGA-BH-A0DG,tumor,01,A12P,LumA,Luminal A,-4,included,,heldout_test
+TCGA-BH-A0DH-01A-11R-A084-07,TCGA-BH-A0DH,tumor,01,A084,LumA,Luminal A,0,included,,discovery_train
+TCGA-BH-A0DH-11A-31R-A089-07,TCGA-BH-A0DH,tumor-adjacent normal,11,A089,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0DI-01A-21R-A12P-07,TCGA-BH-A0DI,tumor,01,A12P,LumA,Luminal A,-5,included,,heldout_test
+TCGA-BH-A0DK-01A-21R-A056-07,TCGA-BH-A0DK,tumor,01,A056,LumA,Luminal A,-4,included,,heldout_test
+TCGA-BH-A0DL-01A-11R-A115-07,TCGA-BH-A0DL,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A0DL-11A-13R-A115-07,TCGA-BH-A0DL,tumor-adjacent normal,11,A115,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0DO-01B-11R-A12D-07,TCGA-BH-A0DO,tumor,01,A12D,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0DO-11A-22R-A12D-07,TCGA-BH-A0DO,tumor-adjacent normal,11,A12D,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0DP-01A-21R-A056-07,TCGA-BH-A0DP,tumor,01,A056,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0DQ-01A-11R-A084-07,TCGA-BH-A0DQ,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0DS-01A-11R-A056-07,TCGA-BH-A0DS,tumor,01,A056,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0DT-01A-21R-A12D-07,TCGA-BH-A0DT,tumor,01,A12D,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0DX-01A-11R-A115-07,TCGA-BH-A0DX,tumor,01,A115,LumA,Luminal A,-4,included,,discovery_train
+TCGA-BH-A0DZ-01A-11R-A00Z-07,TCGA-BH-A0DZ,tumor,01,A00Z,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-BH-A0E0-01A-11R-A056-07,TCGA-BH-A0E0,tumor,01,A056,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A0E1-01A-11R-A056-07,TCGA-BH-A0E1,tumor,01,A056,LumA,Luminal A,-12,included,,discovery_train
+TCGA-BH-A0E2-01A-11R-A056-07,TCGA-BH-A0E2,tumor,01,A056,LumA,Luminal A,-8,included,,discovery_train
+TCGA-BH-A0E6-01A-11R-A034-07,TCGA-BH-A0E6,tumor,01,A034,Basal,Basal-like,-13,included,,heldout_test
+TCGA-BH-A0E7-01A-11R-A034-07,TCGA-BH-A0E7,tumor,01,A034,LumA,Luminal A,-12,included,,discovery_train
+TCGA-BH-A0E9-01B-11R-A115-07,TCGA-BH-A0E9,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0EA-01A-11R-A115-07,TCGA-BH-A0EA,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0EB-01A-11R-A034-07,TCGA-BH-A0EB,tumor,01,A034,LumA,Luminal A,-12,included,,discovery_train
+TCGA-BH-A0EE-01A-11R-A034-07,TCGA-BH-A0EE,tumor,01,A034,Her2,HER2-enriched,-11,included,,heldout_test
+TCGA-BH-A0EI-01A-11R-A115-07,TCGA-BH-A0EI,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0GY-01A-11R-A056-07,TCGA-BH-A0GY,tumor,01,A056,LumA,Luminal A,-3,included,,discovery_train
+TCGA-BH-A0GZ-01A-11R-A056-07,TCGA-BH-A0GZ,tumor,01,A056,LumA,Luminal A,0,included,,discovery_train
+TCGA-BH-A0H0-01A-11R-A056-07,TCGA-BH-A0H0,tumor,01,A056,LumB,Luminal B,-10,included,,heldout_test
+TCGA-BH-A0H3-01A-11R-A12P-07,TCGA-BH-A0H3,tumor,01,A12P,LumA,Luminal A,-2,included,,discovery_train
+TCGA-BH-A0H5-01A-21R-A115-07,TCGA-BH-A0H5,tumor,01,A115,LumA,Luminal A,-2,included,,discovery_train
+TCGA-BH-A0H6-01A-21R-A056-07,TCGA-BH-A0H6,tumor,01,A056,LumA,Luminal A,-5,included,,heldout_test
+TCGA-BH-A0H7-01A-13R-A056-07,TCGA-BH-A0H7,tumor,01,A056,LumA,Luminal A,-3,included,,heldout_test
+TCGA-BH-A0H9-01A-11R-A056-07,TCGA-BH-A0H9,tumor,01,A056,LumA,Luminal A,-3,included,,discovery_train
+TCGA-BH-A0HA-01A-11R-A12P-07,TCGA-BH-A0HA,tumor,01,A12P,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0HB-01A-11R-A056-07,TCGA-BH-A0HB,tumor,01,A056,LumA,Luminal A,-8,included,,discovery_train
+TCGA-BH-A0HF-01A-11R-A056-07,TCGA-BH-A0HF,tumor,01,A056,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0HI-01A-11R-A084-07,TCGA-BH-A0HI,tumor,01,A084,LumA,Luminal A,-12,included,,discovery_train
+TCGA-BH-A0HK-01A-11R-A056-07,TCGA-BH-A0HK,tumor,01,A056,LumA,Luminal A,0,included,,discovery_train
+TCGA-BH-A0HK-11A-11R-A089-07,TCGA-BH-A0HK,tumor-adjacent normal,11,A089,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A0HL-01A-11R-A034-07,TCGA-BH-A0HL,tumor,01,A034,Basal,Basal-like,-13,included,,heldout_test
+TCGA-BH-A0HN-01A-11R-A084-07,TCGA-BH-A0HN,tumor,01,A084,Basal,Basal-like,-13,included,,heldout_test
+TCGA-BH-A0HO-01A-11R-A034-07,TCGA-BH-A0HO,tumor,01,A034,LumA,Luminal A,-12,included,,discovery_train
+TCGA-BH-A0HP-01A-12R-A084-07,TCGA-BH-A0HP,tumor,01,A084,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0HQ-01A-11R-A034-07,TCGA-BH-A0HQ,tumor,01,A034,LumA,Luminal A,-5,included,,heldout_test
+TCGA-BH-A0HU-01A-11R-A034-07,TCGA-BH-A0HU,tumor,01,A034,LumB,Luminal B,-2,included,,heldout_test
+TCGA-BH-A0HW-01A-11R-A034-07,TCGA-BH-A0HW,tumor,01,A034,LumB,Luminal B,-10,included,,discovery_train
+TCGA-BH-A0HX-01A-21R-A056-07,TCGA-BH-A0HX,tumor,01,A056,LumA,Luminal A,-10,included,,discovery_train
+TCGA-BH-A0HY-01A-11R-A056-07,TCGA-BH-A0HY,tumor,01,A056,Her2,HER2-enriched,-1,included,,discovery_train
+TCGA-BH-A0RX-01A-21R-A084-07,TCGA-BH-A0RX,tumor,01,A084,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A0W3-01A-11R-A109-07,TCGA-BH-A0W3,tumor,01,A109,LumB,Luminal B,-12,included,,discovery_train
+TCGA-BH-A0W4-01A-11R-A109-07,TCGA-BH-A0W4,tumor,01,A109,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A0W5-01A-11R-A109-07,TCGA-BH-A0W5,tumor,01,A109,LumA,Luminal A,-5,included,,heldout_test
+TCGA-BH-A0W7-01A-11R-A115-07,TCGA-BH-A0W7,tumor,01,A115,LumA,Luminal A,-4,included,,discovery_train
+TCGA-BH-A0WA-01A-11R-A109-07,TCGA-BH-A0WA,tumor,01,A109,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A18F-01A-11R-A12D-07,TCGA-BH-A18F,tumor,01,A12D,LumB,Luminal B,-4,included,,discovery_train
+TCGA-BH-A18G-01A-11R-A12D-07,TCGA-BH-A18G,tumor,01,A12D,Basal,Basal-like,-13,included,,heldout_test
+TCGA-BH-A18H-01A-11R-A12D-07,TCGA-BH-A18H,tumor,01,A12D,LumA,Luminal A,-2,included,,discovery_train
+TCGA-BH-A18I-01A-11R-A12D-07,TCGA-BH-A18I,tumor,01,A12D,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A18J-01A-11R-A12D-07,TCGA-BH-A18J,tumor,01,A12D,LumB,Luminal B,-1,included,,discovery_train
+TCGA-BH-A18J-11A-31R-A12D-07,TCGA-BH-A18J,tumor-adjacent normal,11,A12D,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A18K-01A-11R-A12D-07,TCGA-BH-A18K,tumor,01,A12D,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A18K-11A-13R-A12D-07,TCGA-BH-A18K,tumor-adjacent normal,11,A12D,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A18L-01A-32R-A12D-07,TCGA-BH-A18L,tumor,01,A12D,LumB,Luminal B,-10,included,,discovery_train
+TCGA-BH-A18L-11A-42R-A12D-07,TCGA-BH-A18L,tumor-adjacent normal,11,A12D,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A18M-01A-11R-A12D-07,TCGA-BH-A18M,tumor,01,A12D,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A18M-11A-33R-A12D-07,TCGA-BH-A18M,tumor-adjacent normal,11,A12D,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A18N-01A-11R-A12D-07,TCGA-BH-A18N,tumor,01,A12D,LumA,Luminal A,-12,included,,heldout_test
+TCGA-BH-A18P-01A-11R-A12D-07,TCGA-BH-A18P,tumor,01,A12D,Her2,HER2-enriched,-1,included,,heldout_test
+TCGA-BH-A18Q-01A-12R-A12D-07,TCGA-BH-A18Q,tumor,01,A12D,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A18Q-11A-34R-A12D-07,TCGA-BH-A18Q,tumor-adjacent normal,11,A12D,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A18R-01A-11R-A12D-07,TCGA-BH-A18R,tumor,01,A12D,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-BH-A18S-01A-11R-A12D-07,TCGA-BH-A18S,tumor,01,A12D,LumA,Luminal A,-12,included,,discovery_train
+TCGA-BH-A18S-11A-43R-A12D-07,TCGA-BH-A18S,tumor-adjacent normal,11,A12D,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A18T-01A-11R-A12D-07,TCGA-BH-A18T,tumor,01,A12D,LumA,Luminal A,0,included,,discovery_train
+TCGA-BH-A18U-01A-21R-A12D-07,TCGA-BH-A18U,tumor,01,A12D,LumB,Luminal B,-2,included,,heldout_test
+TCGA-BH-A18U-11A-23R-A12D-07,TCGA-BH-A18U,tumor-adjacent normal,11,A12D,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A18V-01A-11R-A12D-07,TCGA-BH-A18V,tumor,01,A12D,Basal,Basal-like,-13,included,,heldout_test
+TCGA-BH-A1EO-01A-11R-A137-07,TCGA-BH-A1EO,tumor,01,A137,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A1ES-01A-11R-A137-07,TCGA-BH-A1ES,tumor,01,A137,LumA,Luminal A,-9,included,,discovery_train
+TCGA-BH-A1ET-01A-11R-A137-07,TCGA-BH-A1ET,tumor,01,A137,LumA,Luminal A,-12,included,,discovery_train
+TCGA-BH-A1ET-11B-23R-A137-07,TCGA-BH-A1ET,tumor-adjacent normal,11,A137,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A1EU-01A-11R-A137-07,TCGA-BH-A1EU,tumor,01,A137,LumA,Luminal A,-5,included,,discovery_train
+TCGA-BH-A1EU-11A-23R-A137-07,TCGA-BH-A1EU,tumor-adjacent normal,11,A137,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-BH-A1EV-01A-11R-A137-07,TCGA-BH-A1EV,tumor,01,A137,Her2,HER2-enriched,-1,included,,heldout_test
+TCGA-BH-A1EW-01A-11R-A137-07,TCGA-BH-A1EW,tumor,01,A137,LumB,Luminal B,-3,included,,discovery_train
+TCGA-BH-A1F0-01A-11R-A137-07,TCGA-BH-A1F0,tumor,01,A137,Basal,Basal-like,-13,included,,discovery_train
+TCGA-BH-A1F0-11B-23R-A137-07,TCGA-BH-A1F0,tumor-adjacent normal,11,A137,Normal,Normal-like,-5,excluded,non_primary_tumor,excluded
+TCGA-C8-A12K-01A-21R-A115-07,TCGA-C8-A12K,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-C8-A12L-01A-11R-A115-07,TCGA-C8-A12L,tumor,01,A115,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-C8-A12M-01A-11R-A115-07,TCGA-C8-A12M,tumor,01,A115,LumB,Luminal B,-10,included,,discovery_train
+TCGA-C8-A12N-01A-11R-A115-07,TCGA-C8-A12N,tumor,01,A115,LumA,Luminal A,-12,included,,discovery_train
+TCGA-C8-A12O-01A-11R-A115-07,TCGA-C8-A12O,tumor,01,A115,LumA,Luminal A,-2,included,,discovery_train
+TCGA-C8-A12P-01A-11R-A115-07,TCGA-C8-A12P,tumor,01,A115,Her2,HER2-enriched,-11,included,,heldout_test
+TCGA-C8-A12Q-01A-11R-A115-07,TCGA-C8-A12Q,tumor,01,A115,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-C8-A12T-01A-11R-A115-07,TCGA-C8-A12T,tumor,01,A115,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-C8-A12U-01A-11R-A115-07,TCGA-C8-A12U,tumor,01,A115,LumB,Luminal B,-2,included,,discovery_train
+TCGA-C8-A12V-01A-11R-A115-07,TCGA-C8-A12V,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-C8-A12W-01A-11R-A115-07,TCGA-C8-A12W,tumor,01,A115,LumB,Luminal B,-2,included,,heldout_test
+TCGA-C8-A12X-01A-11R-A115-07,TCGA-C8-A12X,tumor,01,A115,LumB,Luminal B,-10,included,,heldout_test
+TCGA-C8-A12Y-01A-11R-A12D-07,TCGA-C8-A12Y,tumor,01,A12D,LumA,Luminal A,0,included,,discovery_train
+TCGA-C8-A12Z-01A-11R-A115-07,TCGA-C8-A12Z,tumor,01,A115,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-C8-A130-01A-31R-A115-07,TCGA-C8-A130,tumor,01,A115,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-C8-A131-01A-11R-A115-07,TCGA-C8-A131,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-C8-A132-01A-31R-A115-07,TCGA-C8-A132,tumor,01,A115,LumA,Luminal A,-2,included,,heldout_test
+TCGA-C8-A133-01A-32R-A12D-07,TCGA-C8-A133,tumor,01,A12D,LumA,Luminal A,-12,included,,discovery_train
+TCGA-C8-A134-01A-11R-A115-07,TCGA-C8-A134,tumor,01,A115,Basal,Basal-like,-13,included,,heldout_test
+TCGA-C8-A135-01A-11R-A115-07,TCGA-C8-A135,tumor,01,A115,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-C8-A137-01A-11R-A115-07,TCGA-C8-A137,tumor,01,A115,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-C8-A138-01A-11R-A115-07,TCGA-C8-A138,tumor,01,A115,Her2,HER2-enriched,-2,included,,discovery_train
+TCGA-C8-A1HF-01A-11R-A137-07,TCGA-C8-A1HF,tumor,01,A137,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-C8-A1HG-01A-11R-A137-07,TCGA-C8-A1HG,tumor,01,A137,LumB,Luminal B,-2,included,,discovery_train
+TCGA-C8-A1HI-01A-11R-A137-07,TCGA-C8-A1HI,tumor,01,A137,LumA,Luminal A,-5,included,,discovery_train
+TCGA-C8-A1HL-01A-11R-A137-07,TCGA-C8-A1HL,tumor,01,A137,LumB,Luminal B,-2,included,,discovery_train
+TCGA-C8-A1HM-01A-12R-A137-07,TCGA-C8-A1HM,tumor,01,A137,LumB,Luminal B,-2,included,,discovery_train
+TCGA-C8-A1HN-01A-11R-A137-07,TCGA-C8-A1HN,tumor,01,A137,LumB,Luminal B,-10,included,,discovery_train
+TCGA-D8-A13Y-01A-11R-A115-07,TCGA-D8-A13Y,tumor,01,A115,LumB,Luminal B,-2,included,,discovery_train
+TCGA-D8-A13Z-01A-11R-A115-07,TCGA-D8-A13Z,tumor,01,A115,Her2,HER2-enriched,-13,included,,discovery_train
+TCGA-D8-A140-01A-11R-A115-07,TCGA-D8-A140,tumor,01,A115,LumB,Luminal B,-10,included,,heldout_test
+TCGA-D8-A141-01A-11R-A115-07,TCGA-D8-A141,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-D8-A142-01A-11R-A115-07,TCGA-D8-A142,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-D8-A143-01A-11R-A115-07,TCGA-D8-A143,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-D8-A145-01A-11R-A115-07,TCGA-D8-A145,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-D8-A147-01A-11R-A115-07,TCGA-D8-A147,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-E2-A105-01A-11R-A10J-07,TCGA-E2-A105,tumor,01,A10J,LumA,Luminal A,-10,included,,heldout_test
+TCGA-E2-A106-01A-11R-A10J-07,TCGA-E2-A106,tumor,01,A10J,LumA,Luminal A,0,included,,discovery_train
+TCGA-E2-A107-01A-11R-A10J-07,TCGA-E2-A107,tumor,01,A10J,LumB,Luminal B,0,included,,discovery_train
+TCGA-E2-A108-01A-13R-A10J-07,TCGA-E2-A108,tumor,01,A10J,Normal,Normal-like,-5,excluded,subtype_outside_four_class_question,excluded
+TCGA-E2-A109-01A-11R-A10J-07,TCGA-E2-A109,tumor,01,A10J,LumB,Luminal B,-10,included,,discovery_train
+TCGA-E2-A10A-01A-21R-A115-07,TCGA-E2-A10A,tumor,01,A115,LumB,Luminal B,0,included,,discovery_train
+TCGA-E2-A10B-01A-11R-A10J-07,TCGA-E2-A10B,tumor,01,A10J,LumA,Luminal A,-12,included,,discovery_train
+TCGA-E2-A10C-01A-21R-A10J-07,TCGA-E2-A10C,tumor,01,A10J,LumB,Luminal B,-2,included,,discovery_train
+TCGA-E2-A10E-01A-21R-A10J-07,TCGA-E2-A10E,tumor,01,A10J,LumA,Luminal A,-12,included,,discovery_train
+TCGA-E2-A10F-01A-11R-A10J-07,TCGA-E2-A10F,tumor,01,A10J,LumA,Luminal A,-5,included,,discovery_train
+TCGA-E2-A14N-01A-31R-A137-07,TCGA-E2-A14N,tumor,01,A137,Basal,Basal-like,-13,included,,discovery_train
+TCGA-E2-A14O-01A-31R-A115-07,TCGA-E2-A14O,tumor,01,A115,LumB,Luminal B,0,included,,discovery_train
+TCGA-E2-A14P-01A-31R-A12D-07,TCGA-E2-A14P,tumor,01,A12D,Her2,HER2-enriched,-11,included,,discovery_train
+TCGA-E2-A14Q-01A-11R-A12D-07,TCGA-E2-A14Q,tumor,01,A12D,LumA,Luminal A,0,included,,discovery_train
+TCGA-E2-A14R-01A-11R-A115-07,TCGA-E2-A14R,tumor,01,A115,Basal,Basal-like,-13,included,,heldout_test
+TCGA-E2-A14S-01A-11R-A12D-07,TCGA-E2-A14S,tumor,01,A12D,LumB,Luminal B,-10,included,,discovery_train
+TCGA-E2-A14T-01A-11R-A115-07,TCGA-E2-A14T,tumor,01,A115,LumA,Luminal A,0,included,,discovery_train
+TCGA-E2-A14V-01A-11R-A12D-07,TCGA-E2-A14V,tumor,01,A12D,Her2,HER2-enriched,-1,included,,discovery_train
+TCGA-E2-A14W-01A-11R-A12D-07,TCGA-E2-A14W,tumor,01,A12D,LumB,Luminal B,0,included,,discovery_train
+TCGA-E2-A14X-01A-11R-A115-07,TCGA-E2-A14X,tumor,01,A115,Basal,Basal-like,-13,included,,discovery_train
+TCGA-E2-A14Y-01A-21R-A12D-07,TCGA-E2-A14Y,tumor,01,A12D,Basal,Basal-like,-13,included,,discovery_train
+TCGA-E2-A14Z-01A-11R-A115-07,TCGA-E2-A14Z,tumor,01,A115,LumA,Luminal A,0,included,,discovery_train
+TCGA-E2-A150-01A-11R-A12D-07,TCGA-E2-A150,tumor,01,A12D,Basal,Basal-like,-13,included,,discovery_train
+TCGA-E2-A152-01A-11R-A12D-07,TCGA-E2-A152,tumor,01,A12D,Her2,HER2-enriched,-1,included,,discovery_train
+TCGA-E2-A153-01A-12R-A12D-07,TCGA-E2-A153,tumor,01,A12D,LumA,Luminal A,-12,included,,heldout_test
+TCGA-E2-A154-01A-11R-A115-07,TCGA-E2-A154,tumor,01,A115,LumA,Luminal A,-12,included,,discovery_train
+TCGA-E2-A155-01A-11R-A12D-07,TCGA-E2-A155,tumor,01,A12D,LumB,Luminal B,-10,included,,heldout_test
+TCGA-E2-A156-01A-11R-A12D-07,TCGA-E2-A156,tumor,01,A12D,LumA,Luminal A,-12,included,,heldout_test
+TCGA-E2-A158-01A-11R-A12D-07,TCGA-E2-A158,tumor,01,A12D,Basal,Basal-like,-13,included,,discovery_train
+TCGA-E2-A159-01A-11R-A115-07,TCGA-E2-A159,tumor,01,A115,Basal,Basal-like,-13,included,,heldout_test
+TCGA-E2-A15A-01A-11R-A12D-07,TCGA-E2-A15A,tumor,01,A12D,LumB,Luminal B,-2,included,,discovery_train
+TCGA-E2-A15A-06A-11R-A12D-07,TCGA-E2-A15A,metastatic,06,A12D,LumB,Luminal B,-2,excluded,non_primary_tumor,excluded
+TCGA-E2-A15C-01A-31R-A12D-07,TCGA-E2-A15C,tumor,01,A12D,LumA,Luminal A,-5,included,,heldout_test
+TCGA-E2-A15D-01A-11R-A115-07,TCGA-E2-A15D,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-E2-A15E-01A-11R-A12D-07,TCGA-E2-A15E,tumor,01,A12D,LumA,Luminal A,-5,included,,discovery_train
+TCGA-E2-A15E-06A-11R-A12D-07,TCGA-E2-A15E,metastatic,06,A12D,LumA,Luminal A,0,excluded,non_primary_tumor,excluded
+TCGA-E2-A15F-01A-11R-A115-07,TCGA-E2-A15F,tumor,01,A115,LumA,Luminal A,-3,included,,discovery_train
+TCGA-E2-A15G-01A-11R-A12D-07,TCGA-E2-A15G,tumor,01,A12D,LumA,Luminal A,-12,included,,discovery_train
+TCGA-E2-A15H-01A-11R-A12D-07,TCGA-E2-A15H,tumor,01,A12D,LumA,Luminal A,0,included,,discovery_train
+TCGA-E2-A15I-01A-21R-A137-07,TCGA-E2-A15I,tumor,01,A137,LumA,Luminal A,-5,included,,discovery_train
+TCGA-E2-A15J-01A-11R-A12P-07,TCGA-E2-A15J,tumor,01,A12P,LumA,Luminal A,-12,included,,discovery_train
+TCGA-E2-A15K-01A-11R-A12P-07,TCGA-E2-A15K,tumor,01,A12P,LumB,Luminal B,-12,included,,discovery_train
+TCGA-E2-A15K-06A-11R-A12P-07,TCGA-E2-A15K,metastatic,06,A12P,LumB,Luminal B,-12,excluded,non_primary_tumor,excluded
+TCGA-E2-A15L-01A-11R-A12D-07,TCGA-E2-A15L,tumor,01,A12D,LumB,Luminal B,-12,included,,discovery_train
+TCGA-E2-A15M-01A-11R-A12D-07,TCGA-E2-A15M,tumor,01,A12D,LumB,Luminal B,-4,included,,discovery_train
+TCGA-E2-A15O-01A-11R-A115-07,TCGA-E2-A15O,tumor,01,A115,LumA,Luminal A,0,included,,discovery_train
+TCGA-E2-A15P-01A-11R-A115-07,TCGA-E2-A15P,tumor,01,A115,LumA,Luminal A,-5,included,,discovery_train
+TCGA-E2-A15R-01A-11R-A115-07,TCGA-E2-A15R,tumor,01,A115,LumA,Luminal A,-10,included,,discovery_train
+TCGA-E2-A15S-01A-11R-A115-07,TCGA-E2-A15S,tumor,01,A115,LumB,Luminal B,-10,included,,heldout_test
+TCGA-E2-A15T-01A-11R-A115-07,TCGA-E2-A15T,tumor,01,A115,LumB,Luminal B,-10,included,,discovery_train
+TCGA-E2-A1AZ-01A-11R-A12P-07,TCGA-E2-A1AZ,tumor,01,A12P,Basal,Basal-like,-13,included,,discovery_train
+TCGA-E2-A1B0-01A-11R-A12P-07,TCGA-E2-A1B0,tumor,01,A12P,Her2,HER2-enriched,-13,included,,discovery_train
+TCGA-E2-A1B1-01A-21R-A12P-07,TCGA-E2-A1B1,tumor,01,A12P,LumA,Luminal A,-5,included,,discovery_train
+TCGA-E2-A1B4-01A-11R-A12P-07,TCGA-E2-A1B4,tumor,01,A12P,LumA,Luminal A,-12,included,,heldout_test
+TCGA-E2-A1B5-01A-21R-A12P-07,TCGA-E2-A1B5,tumor,01,A12P,Basal,Basal-like,-13,included,,discovery_train
+TCGA-E2-A1B6-01A-31R-A12P-07,TCGA-E2-A1B6,tumor,01,A12P,LumA,Luminal A,-5,included,,heldout_test
+TCGA-E2-A1BC-01A-11R-A12P-07,TCGA-E2-A1BC,tumor,01,A12P,LumA,Luminal A,-5,included,,discovery_train
+TCGA-E2-A1BD-01A-11R-A12P-07,TCGA-E2-A1BD,tumor,01,A12P,LumA,Luminal A,-7,included,,discovery_train

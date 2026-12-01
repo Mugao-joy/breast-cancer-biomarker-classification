@@ -1,0 +1,4 @@
+tissue_type,sample_type_code,sample_type_name,n_samples
+metastatic,06,metastatic,3
+tumor,01,primary solid tumor,522
+tumor-adjacent normal,11,solid tissue normal,22

@@ -1,0 +1,26 @@
+patient_id,n_samples,sample_ids,tissue_types,pam50_labels,cohorts
+TCGA-A7-A13F,2,TCGA-A7-A13F-11A-42R-A12P-07;TCGA-A7-A13F-01A-11R-A12P-07,tumor-adjacent normal;tumor,Normal;LumB,excluded;heldout_test
+TCGA-BH-A0AY,2,TCGA-BH-A0AY-11A-23R-A089-07;TCGA-BH-A0AY-01A-21R-A00Z-07,tumor-adjacent normal;tumor,Normal;LumB,excluded;discovery_train
+TCGA-BH-A0B3,2,TCGA-BH-A0B3-01A-11R-A056-07;TCGA-BH-A0B3-11B-21R-A089-07,tumor;tumor-adjacent normal,Basal;Normal,discovery_train;excluded
+TCGA-BH-A0BJ,2,TCGA-BH-A0BJ-11A-23R-A089-07;TCGA-BH-A0BJ-01A-11R-A056-07,tumor-adjacent normal;tumor,Normal;LumA,excluded;heldout_test
+TCGA-BH-A0BS,2,TCGA-BH-A0BS-11A-11R-A12P-07;TCGA-BH-A0BS-01A-11R-A12P-07,tumor-adjacent normal;tumor,Normal;LumA,excluded;heldout_test
+TCGA-BH-A0BZ,2,TCGA-BH-A0BZ-11A-61R-A12P-07;TCGA-BH-A0BZ-01A-31R-A12P-07,tumor-adjacent normal;tumor,Normal;LumB,excluded;discovery_train
+TCGA-BH-A0C0,2,TCGA-BH-A0C0-11A-21R-A089-07;TCGA-BH-A0C0-01A-21R-A056-07,tumor-adjacent normal;tumor,Normal;LumB,excluded;discovery_train
+TCGA-BH-A0C3,2,TCGA-BH-A0C3-11A-23R-A12P-07;TCGA-BH-A0C3-01A-21R-A12P-07,tumor-adjacent normal;tumor,Normal;LumB,excluded;discovery_train
+TCGA-BH-A0DH,2,TCGA-BH-A0DH-11A-31R-A089-07;TCGA-BH-A0DH-01A-11R-A084-07,tumor-adjacent normal;tumor,Normal;LumA,excluded;discovery_train
+TCGA-BH-A0DL,2,TCGA-BH-A0DL-01A-11R-A115-07;TCGA-BH-A0DL-11A-13R-A115-07,tumor;tumor-adjacent normal,Basal;Normal,discovery_train;excluded
+TCGA-BH-A0DO,2,TCGA-BH-A0DO-11A-22R-A12D-07;TCGA-BH-A0DO-01B-11R-A12D-07,tumor-adjacent normal;tumor,Normal;LumA,excluded;discovery_train
+TCGA-BH-A0HK,2,TCGA-BH-A0HK-11A-11R-A089-07;TCGA-BH-A0HK-01A-11R-A056-07,tumor-adjacent normal;tumor,Normal;LumA,excluded;discovery_train
+TCGA-BH-A18J,2,TCGA-BH-A18J-11A-31R-A12D-07;TCGA-BH-A18J-01A-11R-A12D-07,tumor-adjacent normal;tumor,Normal;LumB,excluded;discovery_train
+TCGA-BH-A18K,2,TCGA-BH-A18K-01A-11R-A12D-07;TCGA-BH-A18K-11A-13R-A12D-07,tumor;tumor-adjacent normal,Basal;Normal,discovery_train;excluded
+TCGA-BH-A18L,2,TCGA-BH-A18L-01A-32R-A12D-07;TCGA-BH-A18L-11A-42R-A12D-07,tumor;tumor-adjacent normal,LumB;Normal,discovery_train;excluded
+TCGA-BH-A18M,2,TCGA-BH-A18M-11A-33R-A12D-07;TCGA-BH-A18M-01A-11R-A12D-07,tumor-adjacent normal;tumor,Normal;LumA,excluded;discovery_train
+TCGA-BH-A18Q,2,TCGA-BH-A18Q-01A-12R-A12D-07;TCGA-BH-A18Q-11A-34R-A12D-07,tumor;tumor-adjacent normal,Basal;Normal,discovery_train;excluded
+TCGA-BH-A18S,2,TCGA-BH-A18S-01A-11R-A12D-07;TCGA-BH-A18S-11A-43R-A12D-07,tumor;tumor-adjacent normal,LumA;Normal,discovery_train;excluded
+TCGA-BH-A18U,2,TCGA-BH-A18U-11A-23R-A12D-07;TCGA-BH-A18U-01A-21R-A12D-07,tumor-adjacent normal;tumor,Normal;LumB,excluded;heldout_test
+TCGA-BH-A1ET,2,TCGA-BH-A1ET-01A-11R-A137-07;TCGA-BH-A1ET-11B-23R-A137-07,tumor;tumor-adjacent normal,LumA;Normal,discovery_train;excluded
+TCGA-BH-A1EU,2,TCGA-BH-A1EU-11A-23R-A137-07;TCGA-BH-A1EU-01A-11R-A137-07,tumor-adjacent normal;tumor,Normal;LumA,excluded;discovery_train
+TCGA-BH-A1F0,2,TCGA-BH-A1F0-01A-11R-A137-07;TCGA-BH-A1F0-11B-23R-A137-07,tumor;tumor-adjacent normal,Basal;Normal,discovery_train;excluded
+TCGA-E2-A15A,2,TCGA-E2-A15A-06A-11R-A12D-07;TCGA-E2-A15A-01A-11R-A12D-07,metastatic;tumor,LumB;LumB,excluded;discovery_train
+TCGA-E2-A15E,2,TCGA-E2-A15E-01A-11R-A12D-07;TCGA-E2-A15E-06A-11R-A12D-07,tumor;metastatic,LumA;LumA,discovery_train;excluded
+TCGA-E2-A15K,2,TCGA-E2-A15K-06A-11R-A12P-07;TCGA-E2-A15K-01A-11R-A12P-07,metastatic;tumor,LumB;LumB,excluded;discovery_train

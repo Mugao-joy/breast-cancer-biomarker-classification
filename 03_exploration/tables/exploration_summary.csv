@@ -1,0 +1,9 @@
+"item","value"
+"n_discovery",411
+"pc1_variance_fraction",0.153920689599567
+"pc2_variance_fraction",0.0756168747412619
+"pc3_variance_fraction",0.0455935917954524
+"plate_chi_square",52.0460841998602
+"plate_simulated_p",0.00719856028794241
+"n_qc_flagged_discovery_samples",12
+"n_variable_genes_for_pca",2000

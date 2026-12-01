@@ -1,0 +1,7 @@
+"contrast","n_genes","n_fdr_0.05","n_fdr_0.05_and_abs_difference_0.5"
+"LumA_vs_LumB",17814,6255,1244
+"LumA_vs_Her2",17814,7703,2543
+"LumA_vs_Basal",17814,12212,5390
+"LumB_vs_Her2",17814,5067,1681
+"LumB_vs_Basal",17814,10762,4675
+"Her2_vs_Basal",17814,7650,3369

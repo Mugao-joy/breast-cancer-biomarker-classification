@@ -1,0 +1,21 @@
+{
+  "selection_metric": "discovery_cv_macro_f1",
+  "simpler_model_margin": 0.01,
+  "selected_model": "l2_logistic",
+  "model_scores": {
+    "majority_dummy": 0.155203081232493,
+    "unpenalized_logistic": 0.8645380910555664,
+    "l2_logistic": 0.8828066952321116,
+    "lda": 0.8529201831062947,
+    "hist_gradient_boosting": 0.8798140333571262,
+    "linear_svc": 0.8758658326768071,
+    "random_forest": 0.8909372306243011
+  },
+  "data_driven_panel": "data_driven_all_genes_200",
+  "data_driven_k": 200,
+  "data_driven_macro_f1_mean": 0.8743420973824051,
+  "non_pam50_panel": "data_driven_non_pam50_50",
+  "non_pam50_k": 50,
+  "non_pam50_macro_f1_mean": 0.8525645213211378,
+  "heldout_used_for_selection": false
+}

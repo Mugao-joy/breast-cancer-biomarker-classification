@@ -1,0 +1,19 @@
+plate,tissue_type,n_samples
+A034,tumor,90
+A115,tumor,87
+A00Z,tumor,85
+A056,tumor,49
+A084,tumor,46
+A12D,tumor,42
+A12P,tumor,41
+A109,tumor,38
+A10J,tumor,26
+A137,tumor,16
+A12D,tumor-adjacent normal,8
+A089,tumor-adjacent normal,6
+A12P,tumor-adjacent normal,4
+A137,tumor-adjacent normal,3
+A040,tumor,2
+A12D,metastatic,2
+A115,tumor-adjacent normal,1
+A12P,metastatic,1

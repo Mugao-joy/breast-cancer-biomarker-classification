@@ -1,0 +1,14 @@
+"gene_symbol","biological_category","full_gene_name","why_candidate","selection_basis","expected_in_pam50","predefined_panel_order","present_in_expression"
+"ESR1","Estrogen signalling","estrogen receptor 1","Estrogen-receptor signalling is a defining biological programme of luminal breast cancers.","predefined_biological_candidate","true",1,TRUE
+"ERBB2","HER2 signalling","erb-b2 receptor tyrosine kinase 2","ERBB2 is the receptor gene associated with the HER2-enriched transcriptional programme.","predefined_biological_candidate","true",2,TRUE
+"KRT5","Basal-cell characteristics","keratin 5","Basal cytokeratin expression is a feature of basal-like tumours.","predefined_biological_candidate","true",3,TRUE
+"MKI67","Cell proliferation","marker of proliferation Ki-67","Proliferation separates luminal A from the more proliferative luminal B subtype in the PAM50 model.","predefined_biological_candidate","true",4,TRUE
+"FOXA1","Luminal differentiation","forkhead box A1","FOXA1 is a luminal lineage transcription factor and a PAM50 gene.","predefined_biological_candidate","true",5,TRUE
+"PGR","Progesterone signalling","progesterone receptor","Progesterone-receptor expression is characteristic of luminal differentiation.","predefined_biological_candidate","true",6,TRUE
+"GRB7","HER2 signalling","growth factor receptor bound protein 7","GRB7 lies near ERBB2 and is co-expressed in many HER2-enriched tumours.","predefined_biological_candidate","true",7,TRUE
+"CCNB1","Cell proliferation","cyclin B1","Cyclin B1 is a cell-cycle gene used in the PAM50 proliferation signal.","predefined_biological_candidate","true",8,TRUE
+"KRT14","Basal-cell characteristics","keratin 14","Basal cytokeratin expression is a feature of basal-like tumours.","predefined_biological_candidate","true",9,TRUE
+"GATA3","Luminal differentiation","GATA binding protein 3","GATA3 is a luminal lineage transcription factor and is not itself a PAM50 member.","predefined_biological_candidate","false",10,TRUE
+"KRT17","Basal-cell characteristics","keratin 17","Basal cytokeratin expression is a feature of basal-like tumours.","predefined_biological_candidate","true",11,TRUE
+"EGFR","Basal-cell characteristics","epidermal growth factor receptor","EGFR is part of the basal-like transcriptional pattern in PAM50.","predefined_biological_candidate","true",12,TRUE
+"AURKA","Cell proliferation","aurora kinase A","Aurora kinase A is a proliferation-associated gene and is not itself a PAM50 member.","predefined_biological_candidate","false",13,TRUE

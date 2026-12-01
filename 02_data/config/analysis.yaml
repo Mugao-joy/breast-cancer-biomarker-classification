@@ -1,0 +1,44 @@
+# Shared configuration. Paths are relative to the repository root.
+# Raw files are never modified.
+
+expression_path: 02_data/BRCA.exp.547.med.txt
+subtypes_path: 02_data/BRCA.547.PAM50.SigClust.Subtypes.txt
+biomarkers_path: 04_biomarker_selection/candidate_biomarkers.csv
+pam50_reference_path: 02_data/config/pam50_reference_genes.csv
+subtype_map_path: 02_data/config/subtype_labels.csv
+
+python_tables_dir: 02_data/tables/audit
+python_figures_dir: 02_data/figures/audit
+r_tables_dir: 02_data/tables/audit_r
+r_figures_dir: 02_data/figures/audit_r
+
+# Authoritative discovery / held-out split. Produced by 02_data/brca_audit/cohort.py.
+# That module is shared by later phases so the partition is not reimplemented.
+cohort_seed: 20261201
+test_fraction: 0.20
+include_tissue_type: tumor
+
+# Descriptive QC flags. Flagged samples are retained and listed, not deleted.
+missing_fraction_flag: 0.01
+sample_median_mad_threshold: 3
+distribution_sample_size: 100000
+distribution_sample_seed: 20261201
+discovery_missing_fraction_exclude: 0.20
+pca_variable_genes: 2000
+cv_folds: 5
+cv_seed: 20261201
+model_selection_metric: macro_f1
+simpler_model_margin: 0.01
+
+# Published GDC open-access manifest checksums for the TCGA BRCA 2012 files.
+# https://gdc.cancer.gov/about-data/publications/brca_2012
+expression_md5: 07bb1fcbf92ce9e4468d0e3c0117f2c0
+subtypes_md5: 8c76a476c5b6f4f8deec017c876db156
+expression_bytes: 78821903
+subtypes_bytes: 24782
+
+dataset_name: TCGA-BRCA 547-sample Agilent expression matrix
+publication: "The Cancer Genome Atlas Network. Comprehensive molecular portraits of human breast tumours. Nature. 2012;490:61-70."
+publication_doi: 10.1038/nature11412
+gdc_publication_page: https://gdc.cancer.gov/about-data/publications/brca_2012
+pam50_annotation_source: https://genome-publications.bioinf.unc.edu/PAM50/PAM50_R/pam50_annotation.txt

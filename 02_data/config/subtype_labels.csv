@@ -1,0 +1,6 @@
+raw_label,standard_label,in_four_class_analysis,interpretation
+LumA,Luminal A,true,"PAM50 luminal A call. This is not an estrogen-receptor or progesterone-receptor assay result."
+LumB,Luminal B,true,"PAM50 luminal B call. This is not an estrogen-receptor or progesterone-receptor assay result."
+Her2,HER2-enriched,true,"PAM50 HER2-enriched molecular subtype. This file does not contain HER2 immunohistochemistry or ERBB2 copy-number status."
+Basal,Basal-like,true,"PAM50 basal-like call. Basal-like is not synonymous with triple-negative receptor status, and receptor status is not in this file."
+Normal,Normal-like,false,"PAM50 normal-like call. In this file the same label is used for some primary tumors and for tumor-adjacent normal tissue."

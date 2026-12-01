@@ -1,0 +1,16 @@
+"pam50_label_raw","tissue_type","n_samples"
+"Basal","metastatic",0
+"Her2","metastatic",0
+"LumA","metastatic",1
+"LumB","metastatic",2
+"Normal","metastatic",0
+"Basal","tumor",98
+"Her2","tumor",58
+"LumA","tumor",231
+"LumB","tumor",127
+"Normal","tumor",8
+"Basal","tumor-adjacent normal",0
+"Her2","tumor-adjacent normal",0
+"LumA","tumor-adjacent normal",0
+"LumB","tumor-adjacent normal",0
+"Normal","tumor-adjacent normal",22
